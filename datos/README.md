@@ -1,15 +1,23 @@
-# Bases de datos
+# Consumo de Cafeína y Bebidas Energizantes en Estudiantes de Medicina
 
-Esta carpeta contiene la base de datos simulada utilizada para el análisis estadístico sobre el consumo de cafeína y bebidas energéticas en estudiantes de Medicina Humana.
+![Estado del Proyecto](https://shields.io)
+![Curso](https://shields.io)
+![Lenguaje](https://shields.io)
 
-## Archivo principal
-- **`data_cafeina_energeticos_medicina.csv`**: Matriz de datos con **500 observaciones** (participantes `EST-001` a `EST-500`) y **68 variables** organizadas por bloques temáticos (`SD_`, `AN_`, `EV_`, `CA_`, `SX_`, `AC_`).
-- **Formato y codificación:** CSV separado por comas, codificación UTF-8.
+## Resumen del Estudio
+Este repositorio contiene la base de datos, documentación metodológica, scripts de análisis estadístico y resultados del estudio sobre los patrones de consumo de cafeína y bebidas energizantes en estudiantes de Medicina Humana, así como su asociación con la calidad del sueño y manifestaciones clínicas (cardiovasculares y gastrointestinales).
 
-## Formatos compatibles en el proyecto
-- Valores separados por comas (`.csv`)
-- Microsoft Excel (`.xlsx`)
-- IBM SPSS Statistics (`.sav`)
+## Estructura del Repositorio
 
-## Consideraciones metodológicas
-Los registros de este archivo fueron generados mediante simulación estadística en **R** con semilla reproducible (`set.seed(2026)`). Las relaciones entre variables (como el impacto de la cafeína y bebidas energéticas sobre las horas de sueño y síntomas adversos) responden a parámetros epidemiológicos simulados con fines estrictamente académicos y demostrativos.
+* **`datos/`**: Bases de datos en formato `.csv` (datos crudos y procesados listos para analizar).
+* **`documentos/`**: Diccionario de variables, protocolo metodológico e instrumento de recolección.
+* **`scripts/`**: Código reproducible en R para limpieza de datos, estadística descriptiva y pruebas de hipótesis.
+* **`resultados/`**: Tablas estadísticas y gráficos exportados en alta resolución.
+
+## Metodología Breve
+* **Población:** Estudiantes de Medicina Humana (Preclínica, Clínica e Internado).
+* **Variables principales:** Consumo diario estimado de cafeína (mg/día), frecuencia de guardias académicas, horas de sueño, frecuencia cardíaca en reposo y síntomas asociados.
+
+## Autores
+* **[Tu Nombre Completo]** - *Investigador Principal* - Universidad Privada San Juan Bautista
+* **Asesor/Docente:** [SEGUNDO VICENTE CASTRO]
