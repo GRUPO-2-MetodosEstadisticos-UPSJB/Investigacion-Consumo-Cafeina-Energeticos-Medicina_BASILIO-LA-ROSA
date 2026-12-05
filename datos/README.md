@@ -1,23 +1,18 @@
-# Consumo de Cafeína y Bebidas Energizantes en Estudiantes de Medicina
+# Carpeta de Datos (`datos/`)
 
-![Estado del Proyecto](https://shields.io)
-![Curso](https://shields.io)
-![Lenguaje](https://shields.io)
+Esta carpeta contiene los conjuntos de datos utilizados para el análisis estadístico del estudio sobre consumo de cafeína y bebidas energizantes en estudiantes de Medicina Humana.
 
-## Resumen del Estudio
-Este repositorio contiene la base de datos, documentación metodológica, scripts de análisis estadístico y resultados del estudio sobre los patrones de consumo de cafeína y bebidas energizantes en estudiantes de Medicina Humana, así como su asociación con la calidad del sueño y manifestaciones clínicas (cardiovasculares y gastrointestinales).
+## Archivos incluidos
+* **`consumo_cafeina_medicina.csv`**: Base de datos limpia en formato CSV (delimitado por comas) con 20 variables demográficas, hábitos de consumo, sueño y parámetros clínicos.
 
-## Estructura del Repositorio
+## Criterios de Cálculo (Estandarización)
+Para estimar la variable `Cafeina_Total_mg_Dia`, se tomaron como referencia las siguientes concentraciones estándar:
+* **Café pasado (1 taza / 240 ml):** ~95 mg de cafeína.
+* **Café instantáneo (1 taza / 240 ml):** ~65 mg de cafeína.
+* **Bebidas energizantes (1 lata / 250–355 ml):** ~80 mg a 115 mg según la marca (`RedBull`, `Monster`, `Volt`).
+* **Té / Mate (1 taza):** ~45 mg de cafeína.
+* **Gaseosa de cola (1 vaso / 250 ml):** ~35 mg de cafeína.
 
-* **`datos/`**: Bases de datos en formato `.csv` (datos crudos y procesados listos para analizar).
-* **`documentos/`**: Diccionario de variables, protocolo metodológico e instrumento de recolección.
-* **`scripts/`**: Código reproducible en R para limpieza de datos, estadística descriptiva y pruebas de hipótesis.
-* **`resultados/`**: Tablas estadísticas y gráficos exportados en alta resolución.
-
-## Metodología Breve
-* **Población:** Estudiantes de Medicina Humana (Preclínica, Clínica e Internado).
-* **Variables principales:** Consumo diario estimado de cafeína (mg/día), frecuencia de guardias académicas, horas de sueño, frecuencia cardíaca en reposo y síntomas asociados.
-
-## Autores
-* **[Tu Nombre Completo]** - *Investigador Principal* - Universidad Privada San Juan Bautista
-* **Asesor/Docente:** [SEGUNDO VICENTE CASTRO]
+## Notas Técnicas
+* **Codificación:** UTF-8 sin caracteres especiales ni tildes en los encabezados para facilitar su lectura directa en **RStudio**, **Python** o **SPSS**.
+* **Valores faltantes:** No aplica (`No_Aplica` se emplea explícitamente para no consumidores).
